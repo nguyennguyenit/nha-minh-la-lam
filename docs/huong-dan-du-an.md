@@ -122,7 +122,7 @@ Nếu chuyển sang máy khác, cài lại Node, Python, FFmpeg, Chrome, chạy 
 
 ## Bản lưu trên GitHub
 
-Repo riêng tư: https://github.com/nguyennguyenit/nha-minh-la-lam, nhánh `main`. Có mã, lời thoại, tài liệu, ảnh và giọng thu gốc.
+Repo **công khai** từ ngày 01/01/2027: https://github.com/nguyennguyenit/nha-minh-la-lam, nhánh `main`. Đẩy gì lên là ai cũng xem được. Có mã, lời thoại, tài liệu, ảnh và giọng thu gốc.
 
 **Không có trên GitHub**, chỉ nằm ở máy này: phim đã xuất, bản nén đã đăng, `luu-tru/` và các tệp trung gian. Danh sách đầy đủ ở `.gitignore`. Phim cần sao lưu riêng.
 
