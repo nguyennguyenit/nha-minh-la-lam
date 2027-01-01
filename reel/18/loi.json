@@ -1,0 +1,23 @@
+[
+["MO", "N", "Bà nội bạn đang mặc cả. Với cái trần nhà.", 0.35],
+["A1", "N", "Trời rét quá. Bà mua cho bạn một cái áo khoác.", 0.35],
+["A2", "B", "Áo đẹp thế! Bao nhiêu tiền đấy bà?", 0.35],
+["A3", "BA", "Rẻ lắm! Có năm chục nghìn!", 0.35],
+["A4", "N", "Nhà bạn, ai nói dối, là bay lên một mét.", 0.35],
+["A5", "B", "Ối! Bà ơi, bà bay kìa! Thế thật ra là bao nhiêu ạ?", 0.35],
+["A6", "BA", "Thì… sáu chục!", 0.35],
+["A7", "N", "Thêm một mét. Đụng trần nhà rồi.", 0.35],
+["A8", "BA", "Bảy chục thôi! Không hơn một xu!", 0.35],
+["A9", "ME", "Ối mẹ ơi! Áo gì mà đắt đến tận trần thế ạ?", 0.35],
+["A10", "N", "Ông nội không ngẩng lên. Ông lật tờ báo.", 0.35],
+["A11", "ONG", "Bốn trăm hai mươi nghìn đồng.", 0.35],
+["A12", "N", "Bà lườm ông. Từ trên cao xuống.", 0.35],
+["A13", "N", "Bạn cũng ngước lên. Và từ dưới này, bạn mới thấy, tay áo của bà, bị thủng một lỗ.", 0.35],
+["A14", "B", "Bà ơi… Thế còn áo của bà đâu?", 0.35],
+["A15", "N", "Lần này, bà không mặc cả nữa.", 0.35],
+["A16", "BA", "Bà định mua cho bà đấy chứ. Mà ra đến chợ, bà lại chỉ nhìn thấy cái áo vừa cháu.", 0.35],
+["A18", "N", "Hôm sau, mẹ mua cho bà một cái áo. Bà hỏi luôn.", 0.35],
+["A19", "BA", "Cái này bao nhiêu?", 0.35],
+["A20", "N", "Mẹ nhìn lên trần nhà. Rồi mẹ đội mũ bảo hiểm vào.", 0.35],
+["A21", "ME", "Dạ, có năm chục nghìn thôi mẹ ạ!", 0.35]
+]

@@ -1,0 +1,33 @@
+# Cài lại được
+node_modules/
+tts-env/
+__pycache__/
+
+# Phim đã xuất và bản nén đã đăng: quá nặng, sao lưu riêng. Ảnh bìa thì giữ
+/phim/*
+!/phim/bia/
+/fanpage/dang/
+*.mp4
+
+# Tệp trung gian, dựng lại được
+/tap-*/work/
+/reel/*/work/
+/tap-*/thu-giong/ra/
+*.npy
+*.log
+*.tmp
+
+# Trong audio/ chỉ giữ bản thu gốc, vì thu lại tốn ký tự
+/tap-*/audio/*
+/reel/*/audio/*
+!/tap-*/audio/raw-saydi/
+!/reel/*/audio/raw-saydi/
+
+# Đồ cũ
+/luu-tru/
+
+# Khóa và cấu hình riêng của máy
+.env*
+*.key
+*.pem
+.claude/

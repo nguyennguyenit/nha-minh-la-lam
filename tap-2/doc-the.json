@@ -1,0 +1,49 @@
+{
+ "W7": "Lát",
+ "E18": "Để...",
+ "W4": "Anh ơi.",
+ "R14": "Thế thì là tại em mày",
+ "L7": [
+  "Bên trong có sáu cái bát. Mỗi cái dán một cái tên.",
+  0.45,
+  "Ông.",
+  0.38,
+  "Bà.",
+  0.38,
+  "Bố.",
+  0.38,
+  "Mẹ.",
+  0.38,
+  "Na.",
+  0.42,
+  "Anh."
+ ],
+ "D8": [
+  "Hai mươi.",
+  0.35,
+  "Mười lăm.",
+  0.35,
+  "Mười.",
+  0.5,
+  "Hai bàn chân thụt dần vào trong chăn."
+ ],
+ "V5": [
+  "Mười một.",
+  0.3,
+  "Mười hai.",
+  0.4,
+  "Tay Na chạm tới hộp kẹo.",
+  0.35,
+  "Còn bạn ôm chặt chân tủ, vì cả hai câu đều là hẹn suông."
+ ],
+ "K14": [
+  "Bài này để mẹ em ký ạ.",
+  0.4,
+  "Từ hôm nay, em sẽ trông nó học bài."
+ ],
+ "S19b": [
+  "Mẹ ơi!",
+  0.15,
+  "Váy con chật rồi."
+ ]
+}

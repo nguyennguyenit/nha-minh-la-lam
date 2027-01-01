@@ -1,0 +1,23 @@
+[
+["MO", "N", "Ông nội bạn đang ngủ. Em gái bạn phải buộc ông vào ghế, kẻo ông bay mất.", 0.35],
+["A1", "N", "Tối nay, mẹ đi làm về muộn. Ông sang nhà bạn, ngồi xem ti vi.", 0.35],
+["A2", "N", "Ông ngáy to quá. Bạn rón rén, tắt ti vi đi.", 0.35],
+["A3", "ONG", "Ông đang xem!", 0.35],
+["A4", "N", "Nhà bạn lạ lắm. Ai nói dối, là bay lên một mét.", 0.35],
+["A5", "B", "Ối! Ông ơi, ông bay rồi kìa! Ông dậy đi!", 0.35],
+["A6", "ONG", "Ông có ngủ đâu.", 0.35],
+["A7", "N", "Thêm một mét. Mắt ông vẫn nhắm tịt.", 0.35],
+["A8", "NA", "Ông ơi, thế ti vi đang chiếu gì ạ?", 0.35],
+["A9", "ONG", "Đang chiếu bóng đá.", 0.35],
+["A10", "N", "Cái ti vi thì đen sì.", 0.35],
+["A11", "B", "Na ơi, giữ ông lại! Ông trôi mất!", 0.35],
+["A12", "B", "Ông buồn ngủ thế này, sao ông không về ngủ hả ông?", 0.35],
+["A13", "N", "Ông hé một mắt. Ông không nhìn ti vi. Ông nhìn ra cửa.", 0.35],
+["A14", "ONG", "Mẹ cháu chưa về. Ông đợi cửa.", 0.35],
+["A16", "ME", "Ơ, bố vẫn chưa ngủ ạ?", 0.35],
+["A17", "ONG", "Bố đang xem ti vi.", 0.35],
+["A18", "N", "Mẹ nhìn cái ti vi. Rồi mẹ nhìn chân ông.", 0.35],
+["A19", "ME", "Vâng. Con cảm ơn bố.", 0.35],
+["A20", "N", "Hôm sau, mẹ lại về muộn. Trên trần nhà, có hai người đang xem ti vi.", 0.35],
+["A21", "B", "Con có ngủ đâu!", 0.35]
+]
