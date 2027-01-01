@@ -120,6 +120,14 @@ Nếu chuyển sang máy khác, cài lại Node, Python, FFmpeg, Chrome, chạy 
 | `tep-nhap/` | Ảnh xem thử, nhật ký, mẩu phim và âm thanh thử |
 | `truoc-sap-xep-2026-12-28/` | Script và tài liệu trước lần sắp xếp thư mục ngày 28/12/2026. `so-doi-cho.json` ghi từng cặp chỗ cũ, chỗ mới, để dời ngược lại khi cần |
 
+## Bản lưu trên GitHub
+
+Repo riêng tư: https://github.com/nguyennguyenit/nha-minh-la-lam, nhánh `main`. Có mã, lời thoại, tài liệu, ảnh và giọng thu gốc.
+
+**Không có trên GitHub**, chỉ nằm ở máy này: phim đã xuất, bản nén đã đăng, `luu-tru/` và các tệp trung gian. Danh sách đầy đủ ở `.gitignore`. Phim cần sao lưu riêng.
+
+Repo không tự cập nhật. Sửa xong thì chạy lần lượt `git add -A`, `git commit -m "…"`, `git push`.
+
 ## Việc còn lại
 
 - [Câu mở mới](cau-mo-reel.md) cho reel 1 đến 5: mới viết, chưa thu giọng và dựng lại. Reel 6 đến 10 đã có bản `-v3`, đã đăng 26/12/2026.
